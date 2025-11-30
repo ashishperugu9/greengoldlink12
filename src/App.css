@@ -1,0 +1,199 @@
+/* GLOBAL FONT SIZE + HIGH TOWER TEXT */
+html {
+  height: 100%;
+  width: 100%;
+  font-size: 20px;                 /* INCREASED FONT SIZE */
+}
+
+body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "High Tower Text", serif;
+  background: #eef5ff;             /* very light blue */
+  min-height: 100vh;
+  color: #0a2a43;                  /* navy text */
+}
+
+.main-content {
+  margin: 0;
+  padding: 0 32px;
+  box-sizing: border-box;
+}
+
+/* NAVBAR — NAVY BLUE */
+nav {
+  background: #09395e;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 18px;
+  gap: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 20px;
+  transition: opacity 0.2s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+/* LOGIN BUTTONS — NAVY BLUE */
+.login-options {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin: 18px 0;
+}
+
+.login-btn {
+  background: #485763;
+  color: #fff;
+  padding: 7px 20px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background: #05243c;
+}
+
+/* HERO SECTION */
+.hero-section {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  margin-bottom: 38px;
+  margin-top: 30px;
+}
+
+.hero-section img {
+  max-width: 420px;
+  width: 50vw;
+  border-radius: 24px;
+  box-shadow: 0 4px 16px #0003;
+}
+
+/* MAIN HEADING */
+.hero-text h1 {
+  color: #39687c;
+  font-size: 2.4rem;
+  margin: 0 0 12px 0;
+}
+
+/* HERO SUBTEXT */
+.hero-text p {
+  font-size: 1.18rem;
+  margin-bottom: 22px;
+  color: #052740;
+}
+
+/* ACTION BUTTON LINKS */
+.action-links a {
+  background: #404c55;
+  color: white;
+  text-decoration: none;
+  padding: 9px 24px;
+  margin-right: 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.action-links a:hover {
+  background: #082e4b;
+}
+
+/* FOOTER */
+footer {
+  background: #11466e;
+  color: #fff;
+  padding: 14px 0;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+}
+
+/* SECTIONS */
+section {
+  margin: 0 0 28px 0;
+  padding: 22px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #0001;
+}
+
+/* INPUT FIELDS */
+input, select {
+  margin: 10px 0;
+  padding: 9px;
+  width: 100%;
+  max-width: 420px;
+  font-size: 1rem;
+  border: 1px solid #9bbad3;
+  border-radius: 6px;
+  background: #f7fbff;
+}
+
+/* BUTTONS */
+button, .submit-btn {
+  background: #14507a;
+  color: white;
+  border: none;
+  padding: 9px 28px;
+  margin: 10px 0 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+button:hover, .submit-btn:hover {
+  background: #0f3a5c;
+}
+
+/* LOW STOCK TEXT */
+.low-stock {
+  color: #c62828;
+  font-weight: bold;
+}
+
+/* PRODUCT & USER CARDS */
+.product-card, .user-card {
+  border: 1px solid #cdd9e8;
+  margin: 16px 0;
+  padding: 18px;
+  background: #f4f8ff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #0001;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-section img {
+    width: 90vw;
+    max-width: 90vw;
+  }
+
+  .main-content {
+    padding: 0 3.5vw;
+  }
+}
